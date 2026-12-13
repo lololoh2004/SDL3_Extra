@@ -1,3 +1,12 @@
+.idea/
+cmake-build-*/
+example/SDL_headers/
+example/SDL3.dll
+example/SDL3.lib
+example/SDLE_example.exe
+example/cmake-build-*/
+
+
 # Prerequisites
 *.d
 
